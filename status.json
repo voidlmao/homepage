@@ -21,8 +21,20 @@
       "title": "排隊中",
       "items": [
         {
+          "title": "移除所有新年相關內容",
+          "detail": "移除遊戲內的新年活動、煙火重播和相關介面。"
+        },
+        {
+          "title": "任務清單文字變成直排",
+          "detail": "調整任務清單的文字排列，改為直排顯示。"
+        },
+        {
+          "title": "走進捷運不要瞬間傳送",
+          "detail": "讓玩家自然走進捷運車廂，不再瞬間傳送。"
+        },
+        {
           "title": "Cutscene fix",
-          "detail": "Fixing the cutscene so it plays as it should. Scheduled for Jan 3."
+          "detail": "修正過場動畫，讓它正常播放。排在 1 月 3 日。"
         },
         {
           "title": "載入畫面——車站自己一層一層蓋起來",
@@ -67,7 +79,7 @@
       "items": [
         {
           "title": "Remaining fixes from the bug batch",
-          "detail": "Eight fixes from the bug batch still without an owner. Waiting on your call for who takes them."
+          "detail": "這批錯誤還有八項修正尚未安排，等待決定。"
         },
         {
           "title": "出電梯後 NPC 會凍結幾秒",
@@ -94,6 +106,10 @@
     {
       "title": "已完成",
       "items": [
+        {
+          "title": "最新測試版發佈到正式版",
+          "detail": "最新測試版已發佈到正式版。"
+        },
         {
           "title": "地圖——尺寸和樓層切換",
           "detail": "讓遊戲裡的地圖顯示正確大小，樓層切換順暢。"
